@@ -1,0 +1,4 @@
+{
+  "cucumberautocomplete.steps": ["src/test/**/*.kt", "src/test/**/*.java", "src/test/**/*.groovy"],
+  "cucumberautocomplete.syncfeatures": "src/test/resources/features/**/*.feature"
+}
